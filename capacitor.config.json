@@ -1,0 +1,9 @@
+{
+  "appId": "com.whckd.cikuda.loader",
+  "appName": "Tracking WH CKD",
+  "webDir": "www",
+  "server": {
+    "url": "https://apk-loader-ckd.vercel.app/",
+    "cleartext": true
+  }
+}
